@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+.env
+flink-checkpoints/
+flink-savepoints/
+benchmark-results/

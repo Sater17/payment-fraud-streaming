@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: Fraud Streaming
+    folder: Fraud Streaming
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards
